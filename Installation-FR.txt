@@ -1,0 +1,57 @@
+﻿TÉLÉPORTATION DEPUIS LE POKÉDEX — v1.0.0
+Guide d'installation en français
+Créateur : Lunark | Licence : MIT
+
+COMPATIBILITÉ
+- Pokémon Pokopia 3.0.0.
+- Recompia sous Windows x64 (Modtopia API 0.12).
+- Mode solo uniquement.
+
+AVANT L'INSTALLATION
+Téléchargez Teleportation-depuis-le-Pokedex-1.0.0.pkmod depuis la
+section Releases du dépôt GitHub. Ne décompressez pas ce fichier.
+Effectuez une copie de votre sauvegarde et désactivez les autres mods
+proposant les mêmes fonctionnalités afin d'éviter les conflits.
+
+MÉTHODE 1 — INSTALLATION MANUELLE
+1. Fermez le jeu et Recompia.
+2. Dans l'Explorateur de fichiers Windows, ouvrez le dossier mods
+   utilisé par votre installation de Recompia.
+3. Copiez le fichier .pkmod directement dans ce dossier.
+4. Relancez Recompia et ouvrez l'onglet Mods.
+5. Activez « Téléportation depuis le Pokédex ».
+6. Vérifiez que « Proposer la téléportation depuis le Pokédex »
+   est activée.
+7. Lancez le jeu.
+
+MÉTHODE 2 — DEPUIS RECOMPIA
+1. Ouvrez Recompia sans lancer le jeu.
+2. Ouvrez l'onglet Mods.
+3. Cliquez sur « Ouvrir le dossier des mods » en bas de la page.
+4. Copiez le fichier .pkmod téléchargé dans le dossier qui s'ouvre.
+5. Revenez à Recompia. Si le mod n'apparaît pas, relancez Recompia.
+6. Activez « Téléportation depuis le Pokédex » et son option
+   « Proposer la téléportation depuis le Pokédex ».
+7. Lancez le jeu.
+
+Si Recompia demande d'autoriser l'exécution de code natif, acceptez
+uniquement si vous faites confiance au fichier téléchargé.
+
+UTILISATION EN JEU
+1. Ouvrez le Pokédex.
+2. Sélectionnez un Pokémon déjà enregistré et présent sur votre île.
+3. Lancez sa recherche et choisissez « Oui » dans le dialogue.
+4. Après la transition, vous arrivez à proximité du Pokémon recherché.
+
+Aucun Pokémon maîtrisant la capacité Téléport n'est nécessaire.
+La transition débute normalement après deux secondes.
+Les Pokémon non enregistrés ou situés sur une autre île ne sont
+pas des destinations de téléportation.
+Si une recherche est déjà active, arrêtez-la avant de la relancer.
+
+DÉSINSTALLATION
+Fermez le jeu, désactivez le mod dans Recompia, puis fermez Recompia.
+Supprimez son fichier .pkmod du dossier mods.
+
+Ce mod est indépendant et non officiel. Il ne contient aucun
+fichier du jeu.

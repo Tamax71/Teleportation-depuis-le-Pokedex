@@ -1,0 +1,153 @@
+id = "poko_warp"
+name = "Téléportation depuis le Pokédex"
+authors = ["Lunark"]
+version = "1.0.0"
+license = "MIT"
+description = "Téléportation depuis le Pokédex, en lançant une recherche, concerne uniquement les Pokémon enregistré et présent sur votre île. Mode solo uniquement."
+loader = ">=0.12.0 <1.0.0"
+game = ["3.0.0"]
+affects = "gameplay"
+
+[[settings]]
+key = "test_native"
+type = "bool"
+default = true
+label = "Proposer la téléportation depuis le Pokédex"
+
+[[hooks."3.0.0"]]
+name = "prompt"
+target = "main+0x10b3714"
+word = 0x97eb4b53
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "dex"
+target = "main+0x10b16a8"
+word = 0x97ebbe26
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "select"
+target = "main+0x10b1768"
+word = 0xaa1603e0
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "cancel"
+target = "main+0x10b16e8"
+word = 0x52970f48
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "lookup"
+target = "main+0x1df560"
+word = 0xb5fffce0
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "local_result"
+target = "main+0x4da4e4"
+word = 0xb9181500
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "finish"
+target = "main+0x4fb430"
+word = 0xb9581428
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "actor"
+target = "main+0x497d24"
+word = 0xb4001160
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "resolve"
+target = "main+0x4df60c"
+word = 0xd503237f
+kind = "replace"
+
+[[hooks."3.0.0"]]
+name = "land"
+target = "main+0x4a7be0"
+word = 0xd503237f
+kind = "replace"
+
+[[hooks."3.0.0"]]
+name = "commit"
+target = "main+0x497ed0"
+word = 0xa91c2909
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "skip_helper"
+target = "main+0x49832c"
+word = 0xd63f0100
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "arrival"
+target = "main+0x4fd1a4"
+word = 0xd10183ff
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "fade"
+target = "main+0x481c44"
+word = 0xf9401e68
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "player_move"
+target = "main+0x498254"
+word = 0xd63f0100
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "tracking_read"
+target = "main+0x4c3f3c"
+word = 0x510006a9
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "dialog"
+target = "main+0xb63bbc"
+word = 0x910243e1
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "outgoing"
+target = "main+0x481dc8"
+word = 0x941c093f
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "incoming"
+target = "main+0x481c40"
+word = 0x941c08fd
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "request"
+target = "main+0x10b17bc"
+word = 0x97c6ab99
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "result"
+target = "main+0x10b17c0"
+word = 0xb940ae68
+kind = "observe"
+
+[[hooks."3.0.0"]]
+name = "wait"
+target = "main+0x47d0c8"
+word = 0x1e282000
+kind = "take_over"
+
+[[hooks."3.0.0"]]
+name = "command"
+target = "main+0x4a0344"
+word = 0xb9400128
+kind = "observe"
