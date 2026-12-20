@@ -44,9 +44,8 @@ Si une recherche est déjà active, arrêtez-la avant de la relancer.
 - Les Pokémon absents, non enregistrés ou présents sur une autre île ne sont pas des destinations de téléportation. Le jeu conserve ses contrôles de destination et de chargement.
 - Le mod ne modifie pas directement les fichiers de sauvegarde. Le jeu peut enregistrer votre nouvelle position.
 
-## Signaler un problème
-
-En cas de difficulté, indiquez la version du jeu et de Recompia, le Pokémon recherché, l'île et le comportement observé. Les lignes contenant `PKWARP` dans le journal du jeu peuvent aider à identifier le problème. Retirez les informations personnelles avant de publier le journal.
+## Guides
+[Guide en Français](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/releases/download/v1.0.0/Installation-FR.txt) - [Guide in English](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/releases/download/v1.0.0/Installation-EN.txt)
 
 ## Créateur et licence
 
