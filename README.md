@@ -45,7 +45,7 @@ Si une recherche est déjà active, arrêtez-la avant de la relancer.
 - Le mod ne modifie pas directement les fichiers de sauvegarde. Le jeu peut enregistrer votre nouvelle position.
 
 ## Guides
-[Guide en Français](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/releases/download/v1.0.0/Installation-FR.txt) - [Guide in English](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/releases/download/v1.0.0/Installation-EN.txt)
+[Guide en Français](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/blob/main/Installation-FR.txt) - [Guide in English](https://github.com/Tamax71/Teleportation-depuis-le-Pokedex/blob/main/Installation-EN.txt)
 
 ## Créateur et licence
 
